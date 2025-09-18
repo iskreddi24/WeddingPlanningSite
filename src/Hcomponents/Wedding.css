@@ -1,0 +1,46 @@
+.wedding-page {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    text-align: center;
+}
+
+.steps:hover {
+    transition: transform all 0.3s ease;
+    cursor: pointer;
+}
+
+.step-card:hover {
+    transform: translateX(1px);
+    transform: translateY(1px);
+}
+
+.steps-container,
+.gallery-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.step-card,
+.gallery-card {
+    background: #fff8f0;
+    padding: 15px;
+    border-radius: 12px;
+    width: 220px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.step-card h3 {
+    color: #c0392b;
+}
+
+.gallery-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.gallery-card:hover {
+    transform: translateX(5px);
+    transform: translateY(5px);
+}
