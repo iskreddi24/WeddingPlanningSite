@@ -39,7 +39,7 @@ function Tirupati() {
 
     return (
         <div style={{ padding: "20px" }}>
-            <h1 style={{ color: "purple" }}>Plan Your Events in Tirupati 🙏</h1>
+            <h1 style={{ color: "purple" }}>Plan Your Events in Tirupati </h1>
             <p>
                 Tirupati offers divine and beautiful venues for weddings, receptions, and
                 special occasions. Explore our top picks:
@@ -56,10 +56,10 @@ function Tirupati() {
                         }}
                     >
                         <h2 style={{ color: "darkgreen" }}>{hall.name}</h2>
-                        <p><b>📍 Location:</b> {hall.location}</p>
-                        <p><b>👥 Capacity:</b> {hall.capacity}</p>
-                        <p><b>💰 Price:</b> {hall.price}</p>
-                        <p><b>📞 Contact:</b> {hall.contact}</p>
+                        <p><b>Location:</b> {hall.location}</p>
+                        <p><b>Capacity:</b> {hall.capacity}</p>
+                        <p><b>Price:</b> {hall.price}</p>
+                        <p><b>Contact:</b> {hall.contact}</p>
                     </div>
                 ))}
             </div>

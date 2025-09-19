@@ -39,7 +39,7 @@ function Hyderabad() {
 
     return (
         <div style={{ padding: "20px" }}>
-            <h1 style={{ color: "darkblue" }}>Plan Your Events in Hyderabad 🎉</h1>
+            <h1 style={{ color: "darkblue" }}>Plan Your Events in Hyderabad </h1>
             <p>
                 We provide beautiful spaces for weddings, birthdays, and corporate
                 events across Hyderabad. Choose from our listed venues:
@@ -48,10 +48,10 @@ function Hyderabad() {
                 {halls.map((hall, index) => (
                     <div key={index} style={{ border: "1px solid gray", borderRadius: "10px", padding: "15px", background: "#f9f9f9" }}>
                         <h2 style={{ color: "darkgreen" }}>{hall.name}</h2>
-                        <p><b>📍 Location:</b> {hall.location}</p>
-                        <p><b>👥 Capacity:</b> {hall.capacity}</p>
-                        <p><b>💰 Price:</b> {hall.price}</p>
-                        <p><b>📞 Contact:</b> {hall.contact}</p>
+                        <p><b> Location:</b> {hall.location}</p>
+                        <p><b>Capacity:</b> {hall.capacity}</p>
+                        <p><b>Price:</b> {hall.price}</p>
+                        <p><b>Contact:</b> {hall.contact}</p>
                     </div>
                 ))}
             </div>

@@ -39,7 +39,7 @@ function Vijayawada() {
 
   return (
     <div style={{ padding: "20px" }}>
-      <h1 style={{ color: "darkred" }}>Plan Your Events in Vijayawada 🎊</h1>
+      <h1 style={{ color: "darkred" }}>Plan Your Events in Vijayawada </h1>
       <p>
         Celebrate weddings, birthdays, and special occasions in beautiful spaces across Vijayawada. 
         Here are some top venues:
@@ -48,10 +48,10 @@ function Vijayawada() {
         {halls.map((hall, index) => (
           <div key={index} style={{ border: "1px solid gray", borderRadius: "10px", padding: "15px", background: "#fdf5f5" }}>
             <h2 style={{ color: "darkgreen" }}>{hall.name}</h2>
-            <p><b>📍 Location:</b> {hall.location}</p>
-            <p><b>👥 Capacity:</b> {hall.capacity}</p>
-            <p><b>💰 Price:</b> {hall.price}</p>
-            <p><b>📞 Contact:</b> {hall.contact}</p>
+            <p><b>Location:</b> {hall.location}</p>
+            <p><b>Capacity:</b> {hall.capacity}</p>
+            <p><b>Price:</b> {hall.price}</p>
+            <p><b>Contact:</b> {hall.contact}</p>
           </div>
         ))}
       </div>

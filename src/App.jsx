@@ -28,7 +28,7 @@ function App() {
         <Route path="*" element={<HomeComp />} />
       </Routes>
       <Footer />
-      {/* <Bank /> */}
+      <Bank />
     </Router>
   );
 }
