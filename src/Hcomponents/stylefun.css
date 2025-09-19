@@ -1,45 +1,61 @@
-.fun-navbar {
-    background: #ffffff;
-    padding: 12px 24px;
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-between;
-    border-radius: 8px;
-    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
-}
-
-.fun-title {
-    color: #000000;
-    font-size: 20px;
-    margin: 0;
-    font-weight: bold;
-}
-
-.fun-menu {
-    list-style: none;
-    display: flex;
-    gap: 10px;
-    margin: 0;
-    padding: 0;
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: center;
-}
-
-.fun-menu li button {
-    text-decoration: none;
-    color: #101010;
-    font-size: 16px;
-    font-weight: 500;
-    padding: 8px 14px;
-    border-radius: 6px;
-    border: 2px solid white;
-    transition: all 0.3s ease-in-out;
-}
-
-.fun-menu li button:hover {
-    background: #d6dfd6;
-    color: #252323;
-}
+    .fun-navbar {
+        background: #ffffff;
+        padding: 12px 24px;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        border-radius: 8px;
+        box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
+    }
+    
+    .fun-title {
+        color: #000000;
+        font-size: 20px;
+        margin: 0;
+        font-weight: bold;
+    }
+    
+    .fun-menu {
+        list-style: none;
+        display: flex;
+        gap: 10px;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+    }
+    
+    .fun-menu li button {
+        text-decoration: none;
+        color: #101010;
+        font-size: 16px;
+        font-weight: 500;
+        padding: 8px 14px;
+        border-radius: 6px;
+        border: 2px solid rgb(255, 255, 255);
+        transition: all 0.3s ease-in-out;
+    }
+    
+    .fun-menu li button:hover {
+        background: #e28b5f;
+        color: #252323;
+    }
+    
+    @media screen and (max-width: 678px) {
+        .fun-navbar {
+            display: flex;
+            flex-direction: column;
+            flex-wrap: wrap;
+        }
+        .fun-title {
+            font-size: medium;
+            padding: 10px;
+        }
+        .fun-menu li button {
+            font-size: small;
+            padding: 3px;
+        }
+    }

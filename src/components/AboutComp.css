@@ -27,7 +27,7 @@
 }
 
 .about-page h2 {
-    color: #a2ff00;
+    color: #f7814a;
     margin-top: 30px;
     font-size: 1.8rem;
     border-left: 5px solid #070707;
@@ -57,7 +57,7 @@
 .about-values {
     background: #fdf3e7;
     padding: 20px;
-    border-left: 5px solid #4dff00;
+    border-left: 5px solid #0d0e0d;
     border-radius: 8px;
     margin-top: 25px;
 }

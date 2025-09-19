@@ -18,6 +18,7 @@ function NavComponent() {
   ];
 
   const [index, setIndex] = useState(0);
+  const [showLocations, setShowLocations] = useState(false);
 
   const handleImg = () => {
     const nextIndex = (index + 1) % arr.length;
@@ -32,14 +33,33 @@ function NavComponent() {
         </div>
 
         <div className="logo">
-          <FaHome size={40} color="blue" />
+          <h3><i>JUEYM</i></h3>
         </div>
 
         <div className="nav-links">
-          <Link to="/"><FaHome size={20} style={{ marginRight: "5px" }} />Home</Link>
-          <Link to="/about"><FaInfoCircle size={20} style={{ marginRight: "5px" }} />About</Link>
-          <Link to="/blog"><FaBlog size={20} style={{ marginRight: "5px" }} />Blog</Link>
-          <Link to="/contact"><FaEnvelope size={20} style={{ marginRight: "5px" }} />Contact</Link>
+          <Link to="/"><FaHome size={20} style={{ marginRight: "5px" }} className="linknav" />Home</Link>
+          <Link to="/about"><FaInfoCircle size={20} style={{ marginRight: "5px" }} className="linknav" />About</Link>
+          <Link to="/blog"><FaBlog size={20} style={{ marginRight: "5px" }} className="linknav" />Blog</Link>
+
+          {/* Contact with dropdown */}
+          <div
+            className="dropdown"
+            onMouseEnter={() => setShowLocations(true)}
+            onMouseLeave={() => setShowLocations(false)}
+          >
+            <Link to="/contact">
+              <FaEnvelope size={20} style={{ marginRight: "5px" }} className="linknav" />
+              Contact
+            </Link>
+
+            {showLocations && (
+              <div className="dropdown-menu">
+                <Link to="/vijayawada">Vijayawada</Link>
+                <Link to="/hyderabad">Hyderabad</Link>
+                <Link to="/tirupati">Tirupathi</Link>
+              </div>
+            )}
+          </div>
         </div>
       </nav>
     </header>
