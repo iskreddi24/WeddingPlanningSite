@@ -25,7 +25,7 @@ function ContactComp() {
     //   "f0PSawKdQD9IUxCgU"
     // )
     //   .then(() => {
-    //     console.log("✅ Admin email sent");
+    //     console.log("Admin email sent");
 
     //     return emailjs.send(
     //       "service_h41xbng",
@@ -35,7 +35,7 @@ function ContactComp() {
     //     );
     //   })
     //   .then(() => {
-    //     alert("✅ Form submitted! Confirmation email sent.");
+    //     alert("Form submitted! Confirmation email sent.");
     //     setFormData({
     //       name: "",
     //       profession: "",
@@ -47,6 +47,7 @@ function ContactComp() {
     //   .catch((err) => {
     //     alert(" Failed to send email: " + err.text);
     //   });
+    console.log("Sending data:", formData);
 
     fetch("http://localhost:8080/api/contact", {
       method: "POST",
@@ -55,10 +56,10 @@ function ContactComp() {
     })
       .then((res) => res.json())
       .then((data) => {
-        alert("✅ Form submitted successfully!");
+        alert("Form submitted successfully!");
         console.log("Response:", data);
       })
-      .catch((err) => console.error("❌ Error:", err));
+      .catch((err) => console.error("Error:", err));
 
   };
 
@@ -149,7 +150,7 @@ function ContactComp() {
           style={{
             width: "100%",
             padding: "10px",
-            background: "#41d717ff",
+            background: "#e03b0dff",
             color: "#fff",
             border: "none",
             borderRadius: "5px",

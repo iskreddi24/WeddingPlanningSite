@@ -10,7 +10,7 @@ import Vijayawada from "./locationcon/Vijayawada";
 import Hyderabad from "./locationcon/Hyderabad";
 import Tirupati from "./locationcon/Tirupati.jsx";
 import Bank from "../ReduxBank/Bank.jsx";
-
+import Hydra from "./BankReduxFun/Hydra.jsx";
 function App() {
   return (
     <Router>
@@ -28,7 +28,8 @@ function App() {
         <Route path="*" element={<HomeComp />} />
       </Routes>
       <Footer />
-      <Bank />
+      {/* <Bank /> */}
+      {/* <Hydra /> */}
     </Router>
   );
 }
